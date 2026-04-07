@@ -1,0 +1,29 @@
+footer {
+    text-align: center;
+    background: url(https://github.com/dgouvvea/Img/blob/main/A/bg.jpg?raw=true);
+    padding: 20px;
+    color: white;
+}
+
+.container{
+    width:80%;
+    max-width: 1200px;
+margin: 0 auto;
+padding: 20px;
+border-radius: 20px;
+background-color: #fff4af;
+}
+
+body{
+    background: #ff4500;
+}
+
+img.titulo{
+    max-width: 100%;
+    height:auto;
+}
+
+header,main{
+    background-color: #fffafa;
+    padding:20px
+}
